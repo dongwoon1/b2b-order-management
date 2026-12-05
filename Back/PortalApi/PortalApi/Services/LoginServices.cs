@@ -1,8 +1,8 @@
-﻿using LoginApi.Models;
-using LoginApi.Repositories;
+﻿using PortalApi.Models;
+using PortalApi.Repositories;
 using Npgsql;
 
-namespace LoginApi.Services
+namespace PortalApi.Services
 {
     public class LoginServices
     {

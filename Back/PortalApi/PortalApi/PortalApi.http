@@ -1,4 +1,4 @@
-@LoginApi_HostAddress = http://localhost:5253
+@PortalApi_HostAddress = http://localhost:5253
 
 ###
 POST https://localhost:7282/api/Login/login
