@@ -3,34 +3,6 @@
   "WorkspaceRootPath": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\services\\loginservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\services\\loginservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\repositories\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\repositories\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\request\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\request\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\loginapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\loginapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\loginapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\loginapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -39,8 +11,36 @@
       "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\repositories\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\repositories\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\loginapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\loginapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\loginapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\loginapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\services\\loginservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\services\\loginservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\request\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|solutionrelative:loginapi\\request\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BC3B28D9-F7F8-90C7-C4D0-0D354DF78ECC}|LoginApi\\LoginApi.csproj|c:\\projectfolder\\newproject\\back\\loginapi\\loginapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,26 +58,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "LoginController.cs",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Controllers\\LoginController.cs",
               "RelativeDocumentMoniker": "LoginApi\\Controllers\\LoginController.cs",
               "ToolTip": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Controllers\\LoginController.cs",
               "RelativeToolTip": "LoginApi\\Controllers\\LoginController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAwCQAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-21T06:14:49.866Z",
               "IsPinned": true,
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "LoginServices.cs",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Services\\LoginServices.cs",
               "RelativeDocumentMoniker": "LoginApi\\Services\\LoginServices.cs",
@@ -91,13 +90,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "LoginRepository.cs",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Repositories\\LoginRepository.cs",
               "RelativeDocumentMoniker": "LoginApi\\Repositories\\LoginRepository.cs",
               "ToolTip": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Repositories\\LoginRepository.cs",
               "RelativeToolTip": "LoginApi\\Repositories\\LoginRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T02:41:15.779Z",
               "IsPinned": true,
@@ -105,7 +104,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "LoginApi.http",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\LoginApi.http",
               "RelativeDocumentMoniker": "LoginApi\\LoginApi.http",
@@ -119,7 +118,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "LoginRequest.cs",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Request\\LoginRequest.cs",
               "RelativeDocumentMoniker": "LoginApi\\Request\\LoginRequest.cs",
@@ -132,7 +131,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "LoginApi",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\LoginApi.csproj",
               "RelativeDocumentMoniker": "LoginApi\\LoginApi.csproj",
@@ -145,20 +144,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Program.cs",
               "RelativeDocumentMoniker": "LoginApi\\Program.cs",
               "ToolTip": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Program.cs",
               "RelativeToolTip": "LoginApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T12:28:06.336Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 5,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "LoginApi\\Properties\\launchSettings.json",
@@ -171,7 +171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "LoginRequest.cs",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\Models\\LoginRequest.cs",
               "RelativeDocumentMoniker": "LoginApi\\Models\\LoginRequest.cs",
@@ -197,7 +197,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\ProjectFolder\\NewProject\\Back\\LoginApi\\LoginApi\\appsettings.json",
               "RelativeDocumentMoniker": "LoginApi\\appsettings.json",
@@ -206,6 +206,7 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-11-23T09:21:10.698Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {

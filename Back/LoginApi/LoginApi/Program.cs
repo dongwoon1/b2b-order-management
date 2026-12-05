@@ -10,8 +10,22 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddScoped<LoginServices>();
 builder.Services.AddScoped<LoginRepository>();
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy(
+        "Angular",
+        policy =>
+        {
+            policy
+                .AllowAnyOrigin()
+                .AllowAnyHeader()
+                .AllowAnyMethod();
+        });
+});
 
 var app = builder.Build();
+
+app.UseCors("Angular");
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
