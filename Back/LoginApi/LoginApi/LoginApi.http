@@ -1,0 +1,10 @@
+@LoginApi_HostAddress = http://localhost:5253
+
+###
+POST https://localhost:7282/api/Login/login
+Content-Type: application/json
+
+{
+  "userId": "admin",
+  "password": "1234"
+}
