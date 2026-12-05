@@ -1,0 +1,161 @@
+html {
+  width: 100%;
+  height: 100%;
+  min-width: 1024px;
+  margin: 0;
+}
+
+.container {
+  overflow-wrap: break-word;
+  font-size: 14px;
+  padding: 12px;
+}
+
+.form-group {
+  display: flex;
+  padding: 4px 8px;
+}
+
+.flex {
+  display: flex;
+}
+
+
+/* HEADER CONTROL */
+.header {
+  padding: 12px 8px 26px;
+}
+
+.header .title {
+  font-weight: 600;
+  font-size: 30px;
+}
+
+
+/* FONTS */
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+
+/* INPUT CONTROL */
+input {
+  height: 16px;
+  padding: 3px;
+  margin: 2px;
+}
+
+
+/* BUTTON CONTROL */
+button {
+  width: 80px;
+}
+
+.button {
+  padding: 0 8px;
+  margin: 2px;
+}
+
+/* TEXT CONTROL */
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-center {
+  text-align: center;
+}
+
+
+/* SIZE CONTROL */
+.offset-1 {
+  padding-left: 30px;
+}
+
+.col {
+  flex: 1;
+}
+
+.col-1 {
+  width: 30px;
+}
+
+.col-2 {
+  width: 60px;
+}
+
+.col-3 {
+  width: 90px;
+}
+
+.col-4 {
+  width: 120px;
+}
+
+.col-5 {
+  width: 150px;
+}
+
+.col-6 {
+  width: 180px;
+}
+
+.col-7 {
+  width: 210px;
+}
+
+.col-8 {
+  width: 240px;
+}
+
+.col-9 {
+  width: 270px;
+}
+
+.col-10 {
+  width: 300px;
+}
+
+.col-11 { 
+  width: 330px; 
+}
+
+.col-12 { 
+  width: 360px; 
+}
+
+.col-13 { 
+  width: 390px; 
+}
+
+.col-14 { 
+  width: 420px; 
+}
+
+.col-15 { 
+  width: 450px; 
+}
+
+.col-16 { 
+  width: 480px; 
+}
+
+.col-17 { 
+  width: 510px; 
+}
+
+.col-18 { 
+  width: 540px; 
+}
+
+.col-19 { 
+  width: 570px; 
+}
+
+.col-20 { 
+  width: 600px; 
+}
+

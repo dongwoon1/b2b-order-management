@@ -1,0 +1,34 @@
+<!-- Login -->
+<div class="container font-inter">
+    <div class="header">
+      <div class="title">LOGIN</div>
+    </div>
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="userId" class="col-3">ID</label>
+        <input
+          class="col-7"
+          type="text"
+          id="userId"
+          formControlName="userId"
+          placeholder="Please enter your ID"
+        >
+      </div>
+      <div class="form-group">
+        <label for="password" class="col-3">PASSWORD</label>
+        <input 
+          class="col-7"
+          type="password"
+          id="password"
+          formControlName="password"
+          placeholder="Please enter your Password"
+        >
+      </div>
+      <div class="flex">
+        <div class="col-7"></div>
+        <div class="offset-1 button">
+          <button matButton="filled" type="submit">LOGIN</button>
+        </div>
+      </div>
+    </form>
+</div>
