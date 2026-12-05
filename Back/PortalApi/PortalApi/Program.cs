@@ -1,5 +1,5 @@
-using LoginApi.Repositories;
-using LoginApi.Services;
+using PortalApi.Repositories;
+using PortalApi.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 

@@ -1,4 +1,4 @@
-namespace LoginApi
+namespace PortalApi
 {
     public class WeatherForecast
     {

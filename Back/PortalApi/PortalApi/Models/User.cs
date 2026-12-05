@@ -1,7 +1,9 @@
-﻿namespace LoginApi.Models
+﻿namespace PortalApi.Models
 {
-    public class LoginRequest
+    public class User
     {
+        public int Id { get; set; }
+
         public string UserId { get; set; } = "";
 
         public string Password { get; set; } = "";

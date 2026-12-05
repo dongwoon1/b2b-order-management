@@ -1,8 +1,8 @@
-using LoginApi.Models;
-using LoginApi.Services;
+using PortalApi.Models;
+using PortalApi.Services;
 using Microsoft.AspNetCore.Mvc;
 
-namespace LoginApi.Controllers
+namespace PortalApi.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]

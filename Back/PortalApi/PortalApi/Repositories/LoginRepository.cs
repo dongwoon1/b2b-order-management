@@ -1,8 +1,8 @@
-﻿using LoginApi.Models;
+﻿using PortalApi.Models;
 using Npgsql;
 using Dapper;
 
-namespace LoginApi.Repositories
+namespace PortalApi.Repositories
 {
     public class LoginRepository
     {
