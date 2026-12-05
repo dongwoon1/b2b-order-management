@@ -4,3 +4,10 @@ build/
 .venv/
 __pycache__/
 .env
+
+# Visual Studio
+.vs/
+
+# .NET Build results
+bin/
+obj/
