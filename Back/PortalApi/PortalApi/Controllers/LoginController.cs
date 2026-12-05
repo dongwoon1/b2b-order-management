@@ -9,20 +9,20 @@ namespace PortalApi.Controllers
     public class LoginController : ControllerBase
     {
 
-        [HttpGet("userTest")]
-        public IActionResult GetUser()
-        {
-            //var service = new Services.LoginServices();
-            var user = _service.GetUser();
-            if (user != null)
-            {
-                return Ok(user);
-            }
-            else
-            {
-                return NotFound("User not found");
-            }
-        }
+        //[HttpGet("userTest")]
+        //public IActionResult GetUser()
+        //{
+        //    //var service = new Services.LoginServices();
+        //    var user = _service.GetUser();
+        //    if (user != null)
+        //    {
+        //        return Ok(user);
+        //    }
+        //    else
+        //    {
+        //        return NotFound("User not found");
+        //    }
+        //}
 
 
 
@@ -36,14 +36,14 @@ namespace PortalApi.Controllers
         [HttpPost("login")]
         public IActionResult Login([FromBody] LoginRequest request)
         {
-            var user = _service.Login(request.UserId, request.Password);
+            var response = _service.Login(request.UserId, request.Password);
 
-            if (user == null)
+            if (response == null)
             {
-                return Unauthorized("로그인 실패");
+                return Unauthorized();
             }
 
-            return Ok(user);
+            return Ok(response);
         }
 
 
