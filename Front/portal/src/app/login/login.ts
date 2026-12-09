@@ -4,6 +4,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
 import { LoginService } from '../services/login-service';
+import { AuthService } from '../services/auth-service';
 
 @Component({
   imports: [
@@ -19,6 +20,7 @@ import { LoginService } from '../services/login-service';
 export class Login {
 
   private loginService = inject(LoginService);
+  private authService = inject(AuthService);
 
   loginForm = new FormGroup({
 
@@ -41,12 +43,15 @@ export class Login {
 
     this.loginService.login(request).subscribe({
       next: (res) => {
-        console.log(res);
+        this.authService.saveToken(res.token);
+        console.log('JWT 저장 완료');
+
       },
       error: (err) => {
         console.error(err)
       }
     })
   } 
+
 
 }

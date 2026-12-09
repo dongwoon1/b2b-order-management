@@ -9,10 +9,11 @@ export class LoginService {
   private http = inject(HttpClient);
 
   login(request: any) {
-      return this.http.post(
+      return this.http.post< {token: string} >(
         'https://localhost:7282/api/Login/login',
         request
       );
   }
+
 }
   
