@@ -3,6 +3,7 @@ import { AuthService } from '../services/auth-service';
 import { inject } from '@angular/core';
 import { Router } from '@angular/router';
 import { catchError, throwError } from 'rxjs';
+import { environment } from '../../environments/environment';
 
 export const authInterceptor: HttpInterceptorFn = (req, next) => {
 
@@ -10,7 +11,7 @@ export const authInterceptor: HttpInterceptorFn = (req, next) => {
   const router = inject(Router);
   const token = authService.getToken();
 
-  if (token && req.url.startsWith('https://localhost:7282/')) {
+  if (token && req.url.startsWith(`${environment.apiUrl}/`)) {
 
     const authReq = req.clone({
       setHeaders: {

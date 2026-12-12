@@ -9,7 +9,6 @@ import { MatIconModule } from '@angular/material/icon';
 @Component({
     imports: [
         RouterOutlet,
-        RouterLink
     ],
     selector: 'app-root',
     styleUrl: './app.css',
