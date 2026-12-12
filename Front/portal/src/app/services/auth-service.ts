@@ -1,4 +1,5 @@
 import { Service } from '@angular/core';
+import { jwtDecode } from 'jwt-decode';
 
 @Service()
 export class AuthService {
@@ -16,7 +17,27 @@ export class AuthService {
   }
 
   isLoggedIn(): boolean {
-    return this.getToken() !== null;
+    const token = this.getToken();
+
+    if (!token) {
+      return false;
+    }
+
+    try {
+      const decoded = jwtDecode(token);
+      const currentTime = Date.now() / 1000;
+
+      if (!decoded.exp || decoded.exp <= currentTime) {
+        this.removeToken();
+        return false;
+      }
+
+    return true;
+    
+    } catch {
+      this.removeToken();
+      return false;
+    }
   }
 
 }

@@ -5,6 +5,7 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
 import { LoginService } from '../services/login-service';
 import { AuthService } from '../services/auth-service';
+import { Router } from '@angular/router';
 
 @Component({
   imports: [
@@ -21,6 +22,7 @@ export class Login {
 
   private loginService = inject(LoginService);
   private authService = inject(AuthService);
+  private router = inject(Router);
 
   loginForm = new FormGroup({
 
@@ -45,6 +47,7 @@ export class Login {
       next: (res) => {
         this.authService.saveToken(res.token);
         console.log('JWT 저장 완료');
+        this.router.navigate(['/home']);
 
       },
       error: (err) => {
