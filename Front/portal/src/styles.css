@@ -16,6 +16,7 @@ html {
   padding: 4px 8px;
 }
 
+.body,
 .flex {
   display: flex;
 }
@@ -27,7 +28,6 @@ html {
 }
 
 .header .title {
-  font-weight: 600;
   font-size: 30px;
 }
 

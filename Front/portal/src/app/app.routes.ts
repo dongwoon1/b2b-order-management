@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
-import { Login } from './login/login';
-import { Home } from './home/home';
+import { Login } from './pages/components/login/login';
+import { Home } from './pages/components/home/home';
 import { authGuard } from './guards/auth-guard';
 
 export const routes: Routes = [
@@ -17,5 +17,9 @@ export const routes: Routes = [
 		path: 'home',
 		component: Home,
 		canActivate: [authGuard],
+	},
+	{
+		path: 'mock/home',
+		component: Home
 	},
 ];

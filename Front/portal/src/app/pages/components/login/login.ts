@@ -3,8 +3,8 @@ import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angula
 import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatIconModule } from '@angular/material/icon';
-import { LoginService } from '../services/login-service';
-import { AuthService } from '../services/auth-service';
+import { LoginService } from '../../../services/login-service';
+import { AuthService } from '../../../services/auth-service';
 import { Router } from '@angular/router';
 
 @Component({
@@ -26,7 +26,7 @@ export class Login {
   errorMessage = '';
 
   loginForm = new FormGroup({
-
+    
     userId: new FormControl('', Validators.required),
     password: new FormControl('', Validators.required)
   });
