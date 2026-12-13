@@ -36,7 +36,7 @@ namespace PortalApi.Repositories
             return user;
         }
 
-        public User Login(string userId, string password)
+        public User Login(string userId)
         {
             using var conn = new NpgsqlConnection(_connectionString);
 
@@ -48,12 +48,8 @@ namespace PortalApi.Repositories
                     user_id AS userId,
                     password
                 FROM users
-                WHERE user_id = @userId
-                AND password = @password",
-                new {
-                    userId, 
-                    password
-                });
+                WHERE user_id = @userId",
+                new { userId });
 
         }
     }

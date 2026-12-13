@@ -54,9 +54,14 @@ namespace PortalApi.Services
         /// <returns></returns>
         public LoginResponse? Login(string userId, string password)
         {
-            var user = _repository.Login(userId, password);
+            var user = _repository.Login(userId);
 
             if (user == null)
+            {
+                return null;
+            }
+
+            if (!BCrypt.Net.BCrypt.Verify(password, user.Password))
             {
                 return null;
             }
