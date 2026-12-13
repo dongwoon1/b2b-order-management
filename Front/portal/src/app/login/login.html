@@ -13,6 +13,9 @@
           formControlName="userId"
           placeholder="Please enter your ID"
         >
+        @if (loginForm.controls.userId.touched && loginForm.controls.userId.hasError('required')) {
+          <div class="error-message">Please enter your ID.</div>
+        }
       </div>
       <div class="form-group">
         <label for="password" class="col-3">PASSWORD</label>
@@ -23,7 +26,13 @@
           formControlName="password"
           placeholder="Please enter your Password"
         >
+        @if (loginForm.controls.password.touched && loginForm.controls.password.hasError('required')) {
+          <div class="error-message">Please enter your Password.</div>
+        }
       </div>
+      @if (errorMessage) {
+        <div class="error-message">{{ errorMessage }}</div>
+      }
       <div class="flex">
         <div class="col-7"></div>
         <div class="offset-1 button">

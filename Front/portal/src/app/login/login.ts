@@ -23,6 +23,7 @@ export class Login {
   private loginService = inject(LoginService);
   private authService = inject(AuthService);
   private router = inject(Router);
+  errorMessage = '';
 
   loginForm = new FormGroup({
 
@@ -33,8 +34,10 @@ export class Login {
   onSubmit() {
     console.log('submit');
 
+    this.errorMessage = '';
 
     if (this.loginForm.invalid) {
+      this.loginForm.markAllAsTouched();
       return;
     }
 
@@ -51,6 +54,14 @@ export class Login {
 
       },
       error: (err) => {
+        if (err.status === 401) {
+          this.errorMessage = 'Invalid ID or Password.';
+        } else if (err.status === 0) {
+          this.errorMessage = 'Unable to connect to the server.';
+        } else {
+          this.errorMessage = 'An unexpected error occurred.';
+        }
+        
         console.error(err)
       }
     })
